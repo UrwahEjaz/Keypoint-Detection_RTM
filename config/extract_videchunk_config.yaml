@@ -1,0 +1,25 @@
+# Configuration file for video and annotation extraction
+# Specify frame ranges for each video or use default values
+
+# Default frame range (used if a video is not specified in the videos section)
+# start_frame: 1
+# end_frame: 100
+
+# Per-video frame range configurations
+# Key is the video filename (e.g., seq25.mp4)
+videos:
+  seq25.mp4:
+    start_frame: 869
+    end_frame: 1648
+  
+  seq26.mp4:
+    start_frame: 1118
+    end_frame: 1900
+  
+  seq27.mp4:
+    start_frame: 1450
+    end_frame: 2210
+  
+  seq29.mp4:
+    start_frame: 691
+    end_frame: 1589
